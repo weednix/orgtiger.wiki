@@ -16,7 +16,7 @@ What does this thing do?
 * performs actions based upon reading spec files
 * validate spec files
 * has CLI
-*     has documentation
-*     run a dry run
-*     manage account alias
+* has documentation
+* run a dry run
+* manage account alias
 
