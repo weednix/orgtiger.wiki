@@ -19,4 +19,5 @@ What does this thing do?
 * has documentation
 * run a dry run
 * manage account alias
+* can run from lambda or other serverless layout
 
